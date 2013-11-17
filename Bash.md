@@ -1,0 +1,9 @@
+## Shortcuts
+### Navigation
+* `ctrl+a` - go to begining of a line
+* `ctrl+e` - go to the end of a line
+
+### Editing
+* `ctrl+u` - delete everything to the begining of the current line
+* `ctrl+k` - delete everything to the end of the current line
+* `ctrl+w` - delete the begining of the current word
