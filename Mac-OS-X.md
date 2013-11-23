@@ -1,5 +1,9 @@
 ## Keyboard shortcuts
 
+### Applications and windows
+
+* `cmd + q` - close application
+
 ### Text navigation and editing 
 
 * `cmd+<-` - equivalent of home
