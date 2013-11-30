@@ -1,3 +1,8 @@
+## Useful bash commands / builtins
+### Env
+* `declare` - manage defined variables, functions etc.
+* `complete` - bash auto-completion
+
 ## Shortcuts
 ### Navigation
 * `ctrl+a` - go to begining of a line
