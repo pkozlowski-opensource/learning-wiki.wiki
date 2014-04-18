@@ -3,7 +3,7 @@
 * `declare` - manage defined variables, functions etc.
 * `complete` - bash auto-completion
 
-## Shortcuts
+## Keyboard shortcuts
 ### Navigation
 * `ctrl+a` - go to begining of a line
 * `ctrl+e` - go to the end of a line
