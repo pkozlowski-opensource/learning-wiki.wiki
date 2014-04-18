@@ -2,7 +2,8 @@
 
 ### Applications and windows
 
-* `cmd + q` - close application
+* `cmd + q` - close an application
+* `cmd + w` - close a window
 
 ### Text navigation and editing 
 
