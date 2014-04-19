@@ -3,6 +3,9 @@
 * `declare` - manage defined variables, functions etc.
 * `complete` - bash auto-completion
 
+### Other
+* `time [other command]` - measure execution time (and other details) of the [other command] 
+
 ## Keyboard shortcuts
 ### Navigation
 * `ctrl+a` - go to begining of a line
