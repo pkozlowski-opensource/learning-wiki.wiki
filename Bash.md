@@ -1,3 +1,6 @@
+## Special variables
+* `$?` - exit status of the last executed command
+
 ## Useful bash commands / builtins
 ### Env
 * `declare` - manage defined variables, functions etc.
