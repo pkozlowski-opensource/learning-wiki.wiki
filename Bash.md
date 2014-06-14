@@ -6,6 +6,10 @@
 * `declare` - manage defined variables, functions etc.
 * `complete` - bash auto-completion
 
+### Disk / filesystem
+* `du -sh ~` - summarize disk usage of each FILE, recursively for directories
+* `df -h` - display free disk space
+
 ### Other
 * `time [other command]` - measure execution time (and other details) of the [other command] 
 
