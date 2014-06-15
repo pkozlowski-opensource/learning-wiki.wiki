@@ -10,6 +10,10 @@
 * `du -sh ~` - summarize disk usage of each FILE, recursively for directories
 * `df -h` - display free disk space
 
+### Processes / jobs
+* `top` - display and update sorted information about processes
+* `ps -ax` - process status
+
 ### Other
 * `time [other command]` - measure execution time (and other details) of the [other command] 
 
