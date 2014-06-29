@@ -9,6 +9,7 @@
 ### Disk / filesystem
 * `du -sh ~` - summarize disk usage of each FILE, recursively for directories
 * `df -h` - display free disk space
+* `tree` - list contents of directories in a tree-like format
 
 ### Processes / jobs
 * `top` - display and update sorted information about processes
