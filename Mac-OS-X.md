@@ -1,3 +1,8 @@
+## Command-line utilities
+
+* `open [sth]` - opens [sth] with the default program
+* `say text` - convert text to audible speech 
+
 ## Keyboard shortcuts
 
 ### Applications and windows
