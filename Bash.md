@@ -1,5 +1,5 @@
 ## Special variables
-* `$?` - exit status of the last executed command
+* `echo $?` - print exit status of the last executed command
 
 ## Useful bash commands / builtins
 ### Env
