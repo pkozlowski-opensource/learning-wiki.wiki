@@ -6,6 +6,9 @@
 * `declare` - manage defined variables, functions etc.
 * `complete` - bash auto-completion
 
+### Files / executables
+* `which -a [executable name]` - find all paths to [executable name]
+
 ### Disk / filesystem
 * `du -sh ~` - summarize disk usage of each FILE, recursively for directories
 * `df -h` - display free disk space
