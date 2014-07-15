@@ -5,3 +5,4 @@
 ## Settings, cache etc.
 * global modules installation paths:
   * Win: `C:\Users\[user name]\AppData\Roaming\npm\node_modules\[module name]`
+  * OSX: `/usr/local/lib/node_modules/[module name]`; binaries linking to this folder from `/usr/local/bin/[module name]`
