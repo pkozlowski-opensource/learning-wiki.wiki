@@ -18,4 +18,6 @@
 
 ### Terminal
 
-* `cmd+t` to open a new terminal window
+* `cmd+t` to open a new terminal tab
+* `cmd+w` to open a new terminal window
+* `cmd +` / `shift+cmd +` - increase / decrease font size
