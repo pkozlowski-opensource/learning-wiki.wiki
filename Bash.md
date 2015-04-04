@@ -30,6 +30,3 @@
 * `ctrl+u` - delete everything to the begining of the current line
 * `ctrl+k` - delete everything to the end of the current line
 * `ctrl+w` - delete the begining of the current word
-
-## To learn
-* custom autocomplete for git branches
