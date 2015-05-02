@@ -17,7 +17,8 @@
 ### Processes / jobs
 * `top` - display and update sorted information about processes
 * `ps -ax` - process status
-* `lsof -i :9877` - check who is listening on port 9877 (needs sudo)
+* `lsof -i :port` - check who is listening on `port` (needs sudo)
+* `kill -9 PID` - kill a process by `PID` (needs sudo)
 
 ### Other
 * `time [other command]` - measure execution time (and other details) of the [other command] 
