@@ -8,6 +8,9 @@
 * `pub cache repair`
 * `pub get`
 
+## Common pitfalls
+* OOM errors during build: `node --max-old-space-size=2000 ./node_modules/.bin/gulp [task name]`
+
 References:
 * https://github.com/dart-lang/homebrew-dart
 * https://www.dartlang.org/tools/pub/cmd/pub-cache.html
