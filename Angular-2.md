@@ -2,6 +2,8 @@
 * run tests on node with:
   * bazel: `bazel run packages/core/test/render3:render3`
   * ibazel:`./node_modules/\@bazel/ibazel/bin/darwin_amd64/ibazel run packages/core/test/render3:render3`  
+* run compiler tests: 
+  * `bazel run packages/compiler-cli/test/compliance`
 
 ## bazel / ibazel
 * ibazel still has issues: https://github.com/bazelbuild/bazel-watcher/issues/117
