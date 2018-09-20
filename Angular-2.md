@@ -8,3 +8,6 @@
 ## bazel / ibazel
 * ibazel still has issues: https://github.com/bazelbuild/bazel-watcher/issues/117
 * ref: https://github.com/alexeagle/angular-bazel-example/wiki/Getting-Started 
+
+### update bazel version
+* need to install new version: https://docs.bazel.build/versions/master/install-os-x.html
