@@ -3,6 +3,11 @@
 * `open [sth]` - opens [sth] with the default program
 * `say text` - convert text to audible speech 
 
+## Block access to websites
+
+* `sudo nano /etc/hosts`
+* `sudo dscacheutil -flushcache`
+
 ## Keyboard shortcuts
 
 ### Applications and windows
