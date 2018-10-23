@@ -8,6 +8,8 @@
 * `sudo nano /etc/hosts`
 * `sudo dscacheutil -flushcache`
 
+source: http://osxdaily.com/2007/03/19/block-access-to-specified-sites-by-modifying-etchosts/
+
 ## Keyboard shortcuts
 
 ### Applications and windows
