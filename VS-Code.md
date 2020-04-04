@@ -8,5 +8,5 @@
 * `ctrl` + `shift` + `->` / `<-` - select / un-select blocks
 
 ## Comments
-* `shift` + `⌘` + `*` - add block comment
-* `⌘` + `*` - toggle block comment (works even if nothing is highlighted!)
+* `⌘` + `*` - toggle line comment
+* `shift` + `⌘` + `*` - toggle block comment (works even if nothing is highlighted to remove comment!)
