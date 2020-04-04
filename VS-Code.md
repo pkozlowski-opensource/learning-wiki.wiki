@@ -1,6 +1,6 @@
 # Keyboard shortcuts to remember
 
-* `⌘1` - quick fix
+* `⌘` + `1` - quick fix
 
 ## Navigation in the editor
 * `alt` + `->` / `<-` - navigate between words 
