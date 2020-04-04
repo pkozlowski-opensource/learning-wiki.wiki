@@ -6,3 +6,7 @@
 * `alt` + `->` / `<-` - navigate between words 
 * `shift` + `alt` + `->` / `<-` - navigate between words with selection
 * `ctrl` + `shift` + `->` / `<-` - select / un-select blocks
+
+## Comments
+* `shift` + `⌘` + `*` - add block comment
+* `⌘` + `*` - toggle block comment (works even if nothing is highlighted!)
