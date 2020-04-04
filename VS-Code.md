@@ -5,7 +5,7 @@
 ## Navigation in the editor
 * `alt` + `->` / `<-` - navigate between words 
 * `shift` + `alt` + `->` / `<-` - navigate between words with selection
-* `ctrl` + `shift` + `->` / `<-` - select / un-select blocks
+* `shift` + `ctrl` + `->` / `<-` - select / un-select blocks
 
 ## Comments
 * `⌘` + `*` - toggle line comment
