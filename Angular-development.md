@@ -1,3 +1,16 @@
+# restarting development
+
+## setup
+* fresh checkout + `yarn install` modifies `yarn.lock` - is it normal? 
+
+## workflows
+
+* `yarn test packages/core/test:test` to run tests
+
+
+
+# prvious
+
 ## ngIvy
 * run tests on node with:
   * bazel: `bazel run packages/core/test/render3:render3`
